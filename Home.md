@@ -2,7 +2,7 @@
 
 Ein Template für deinen JTL-Shop mit Hell- und Dunkelmodus. Dazu gibt es ein Begleit-Plugin mit Einstellungsseite.
 
-**Aktuelle Version: 2.5.0** (Stand des Wikis: 03.12.2026)
+**Aktuelle Version: 2.5.1** (Stand des Wikis: 03.12.2026)
 
 ⚠️ Mach vor jeder Installation und vor jedem Update eine Sicherung von Shop und Datenbank. Probiere Neues zuerst in einem Test-Shop.
 
