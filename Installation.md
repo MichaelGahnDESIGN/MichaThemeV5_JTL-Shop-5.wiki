@@ -8,14 +8,14 @@ Du brauchst: JTL-Shop ab 5.8.0 und das Template NOVA. Geprüft in einem Demo-Sho
 
 | Datei | Wofür |
 |---|---|
-| `MichaThemeV5-plugin-2.4.0.zip` ([Release v2.4.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_JTL-Shop-5/releases/tag/v2.4.0)) | **Empfohlen.** Begleit-Plugin mit komplettem Template. |
-| `michatheme-v5-jtl5-2.4.0.zip` (gleiches Release) | Zum Kopieren von Hand: Template, Begleit-Plugin, Notification Center. |
-| `michatheme-v5-jtl-template-2.4.0.zip` ([Release template-v2.4.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_JTL-Shop-5/releases/tag/template-v2.4.0)) | Nur das Template. |
+| `MichaThemeV5-plugin-2.5.0.zip` ([Release v2.5.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_JTL-Shop-5/releases/tag/v2.5.0)) | **Empfohlen.** Begleit-Plugin mit komplettem Template. |
+| `michatheme-v5-jtl5-2.5.0.zip` (gleiches Release) | Zum Kopieren von Hand: Template, Begleit-Plugin, Notification Center. |
+| `michatheme-v5-jtl-template-2.5.0.zip` ([Release template-v2.5.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_JTL-Shop-5/releases/tag/template-v2.5.0)) | Nur das Template. |
 
 Zu jeder ZIP-Datei gibt es eine Datei mit der Endung `.sha256` (Prüfsumme). So prüfst du auf dem Mac im Terminal, ob die Datei unverändert ist:
 
 ```
-shasum -a 256 -c MichaThemeV5-plugin-2.4.0.zip.sha256
+shasum -a 256 -c MichaThemeV5-plugin-2.5.0.zip.sha256
 ```
 
 Es muss `OK` erscheinen.
